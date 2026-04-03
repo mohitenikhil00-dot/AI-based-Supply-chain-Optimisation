@@ -1,0 +1,9 @@
+flask==2.2.2
+pandas==1.4.3
+scikit-learn==1.1.2
+numpy==1.23.2
+joblib==1.1.0
+google-api-python-client==2.70.0
+google-auth-httplib2==0.1.0
+google-auth-oauthlib==0.4.6
+smtplib==3.9.13
